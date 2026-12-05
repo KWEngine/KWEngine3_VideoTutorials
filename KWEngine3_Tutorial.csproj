@@ -16,7 +16,7 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <PackageReference Include="KWEngine" Version="3.1.0.1" />
+    <PackageReference Include="KWEngine" Version="3.1.0.4" />
   </ItemGroup>
 
   <ItemGroup>
